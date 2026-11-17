@@ -20,6 +20,13 @@
 └─────────────────────────────────────────────────────────────┘
 ```
 
+<br />
+<div align="center">
+  <h2>
+    Profile Views: &nbsp;&nbsp;
+    <img src="https://count.getloli.com/@Donna-Sayos?name=Donna-Sayos&theme=sketch-2&padding=6&scale=1.5&darkmode=auto" height="100" align="absmiddle" alt="Profile Views" />
+  </h2>
+</div>
 
 # Hi, I'm Donna Sayos 👋
 
