@@ -47,6 +47,7 @@
 ## **🛠️ Technical Stack**
 
 ### **Languages & Frameworks**
+
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
@@ -62,12 +63,14 @@
 </p>
 
 ### **Databases & APIs**
+
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
   <img src="https://img.shields.io/badge/RESTful_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
 </p>
 
 ### **Tools & Technologies**
+
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
@@ -87,13 +90,21 @@
 ## **📜 Certifications**
 
 ### **Grace Hopper Program at Fullstack Academy**
-*Certificate of Completion — Full-Stack Web Development (553 Hours)*
+
+_Certificate of Completion — Full-Stack Web Development (553 Hours)_
 
 <br>
 
 <div align="center">
   <img src="GH_Certificate.png" alt="Grace Hopper Certificate" width="500" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
 </div>
+
+<br>
+
+### **Claude Academy**
+
+- **AI Fluency: Framework and Foundations** — _Issued December 10, 2026_ · [View Badge (PDF)](./claude-ai-fluency.pdf) · [Verify Credential](https://academy.claude.com/verify/0c340277687b3bed4df92daf38b67ef9)
+- **Claude 101** — _Issued September 29, 2026_ · [View Badge (PDF)](./claude-academy-badge-claude-101.pdf) · [Verify Credential](https://academy.claude.com/verify/c4c3a0a799a28b8e06873ab90f9fcb78)
 
 ---
 
