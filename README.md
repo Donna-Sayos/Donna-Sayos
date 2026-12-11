@@ -103,10 +103,12 @@ _Certificate of Completion — Full-Stack Web Development (553 Hours)_
 
 ### **Claude Academy**
 
+:
+
 <div align="center">
   <img src="claude101.png" alt="Grace Hopper Certificate" width="500" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
 
-<br><br>
+  <br>
 
   <img src="claude-ai-fluency.png" alt="Grace Hopper Certificate" width="500" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
 </div>
