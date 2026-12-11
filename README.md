@@ -104,13 +104,11 @@ _Certificate of Completion — Full-Stack Web Development (553 Hours)_
 ### **Claude Academy**
 
 <div align="center">
-  <a href="https://academy.claude.com/verify/0c340277687b3bed4df92daf38b67ef9" target="_blank" rel="noopener noreferrer">
-    <img src="claude-ai-fluency.png" alt="AI Fluency: Framework and Foundations Badge" width="240" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://academy.claude.com/verify/c4c3a0a799a28b8e06873ab90f9fcb78" target="_blank" rel="noopener noreferrer">
-    <img src="claude101.png" alt="Claude 101 Badge" width="240" />
-  </a>
+  <img src="claude101.png" alt="Grace Hopper Certificate" width="500" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+
+  <br>
+
+  <img src="claude-ai-fluency.png" alt="Grace Hopper Certificate" width="500" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
 </div>
 
 ---
